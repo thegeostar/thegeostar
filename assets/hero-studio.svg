@@ -72,7 +72,7 @@
   <rect x="132" y="54" width="8" height="122" fill="#2d3952"/>
   <rect x="52" y="112" width="166" height="8" fill="#2d3952"/>
   <rect x="40" y="182" width="190" height="10" fill="#3a4966"/>
-  <text x="135" y="206" text-anchor="middle" fill="#8b949e" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">28°C · Partly Cloudy</text>
+  <text x="135" y="206" text-anchor="middle" fill="#8b949e" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">30°C · Partly Cloudy</text>
 
   <!-- Nameplate sign -->
   <rect x="276" y="42" width="288" height="44" rx="4" fill="#0d1117" stroke="#3b4c6b" stroke-width="3"/>
@@ -81,8 +81,8 @@
 
   <!-- Wall clock -->
   <circle cx="710" cy="70" r="24" fill="#f1f3f5" stroke="#3b4c6b" stroke-width="5"/>
-  <line x1="710" y1="70" x2="710" y2="56" stroke="#1f2937" stroke-width="3" stroke-linecap="round" transform="rotate(253.5 710 70)"/>
-  <line x1="710" y1="70" x2="710" y2="52" stroke="#374151" stroke-width="2" stroke-linecap="round" transform="rotate(162.0 710 70)"/>
+  <line x1="710" y1="70" x2="710" y2="56" stroke="#1f2937" stroke-width="3" stroke-linecap="round" transform="rotate(43.0 710 70)"/>
+  <line x1="710" y1="70" x2="710" y2="52" stroke="#374151" stroke-width="2" stroke-linecap="round" transform="rotate(156.0 710 70)"/>
   <circle cx="710" cy="70" r="3" fill="#e03131"/>
 
   <!-- Bookshelf -->
