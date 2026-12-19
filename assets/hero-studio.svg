@@ -81,8 +81,8 @@
 
   <!-- Wall clock -->
   <circle cx="710" cy="70" r="24" fill="#f1f3f5" stroke="#3b4c6b" stroke-width="5"/>
-  <line x1="710" y1="70" x2="710" y2="56" stroke="#1f2937" stroke-width="3" stroke-linecap="round" transform="rotate(348.5 710 70)"/>
-  <line x1="710" y1="70" x2="710" y2="52" stroke="#374151" stroke-width="2" stroke-linecap="round" transform="rotate(222.0 710 70)"/>
+  <line x1="710" y1="70" x2="710" y2="56" stroke="#1f2937" stroke-width="3" stroke-linecap="round" transform="rotate(118.0 710 70)"/>
+  <line x1="710" y1="70" x2="710" y2="52" stroke="#374151" stroke-width="2" stroke-linecap="round" transform="rotate(336.0 710 70)"/>
   <circle cx="710" cy="70" r="3" fill="#e03131"/>
 
   <!-- Bookshelf -->
